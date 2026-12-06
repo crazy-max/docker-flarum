@@ -3,7 +3,7 @@
 # renovate: datasource=packagist depName=flarum/core
 ARG FLARUM_VERSION=v2.0.2
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 
 FROM tianon/gosu:latest AS gosu
 
