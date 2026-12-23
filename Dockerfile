@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # renovate: datasource=packagist depName=flarum/core
-ARG FLARUM_VERSION=v2.0.2
+ARG FLARUM_VERSION=v2.1.0
 # renovate: datasource=docker depName=alpine versioning=docker
 ARG ALPINE_VERSION=3.25
 
